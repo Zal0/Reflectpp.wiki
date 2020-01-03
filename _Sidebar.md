@@ -3,3 +3,9 @@
 - [Iterating fields](https://github.com/Zal0/Reflectpp/wiki/Iterating-Fields)
 - [Inheritance](https://github.com/Zal0/Reflectpp/wiki/Inheritance)
 - [Composition](https://github.com/Zal0/Reflectpp/wiki/Composition)
+- Arrays
+- Dynamic Arrays (std::vector)
+- Enums
+- Properties
+- Pointers
+- Json Tools
