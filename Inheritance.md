@@ -1,3 +1,12 @@
+```cpp
+REFLECTABLE_CLASS(A)
+public:
+	#define REFLECTION_DATA   \
+		SERIALIZED_FIELD(public, int, a_int) \
+		SERIALIZED_FIELD(public, float, a_float)
+	#include "ReflectDecl.h"
+};
+```
 Use the macro REFLECTABLE_CLASS_INHERITS_x where x is the number of classes you want to inherit from. The first param is the class name and the next ones the inherited classes
 ```cpp
 REFLECTABLE_CLASS_INHERITS_1(B, A)
