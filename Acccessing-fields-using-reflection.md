@@ -1,4 +1,14 @@
-Given the class A initialized like this
+Given the class A 
+```cpp
+REFLECTABLE_CLASS(A)
+public:
+	#define REFLECTION_DATA   \
+		SERIALIZED_FIELD(public, int, a_int) \
+		SERIALIZED_FIELD(public, float, a_float)
+	#include "ReflectDecl.h"
+};
+```
+initialized like this
 ```cpp
 A a;
 a.a_int = 1;
