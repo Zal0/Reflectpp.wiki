@@ -1,3 +1,12 @@
+```cpp
+REFLECTABLE_CLASS(A)
+public:
+	#define REFLECTION_DATA   \
+		SERIALIZED_FIELD(public, int, a_int) \
+		SERIALIZED_FIELD(public, float, a_float)
+	#include "ReflectDecl.h"
+};
+```
 Just add any reflectable class to your Reflectable class like any other field
 ```cpp
 REFLECTABLE_CLASS(C)
@@ -31,4 +40,4 @@ c_a:
  a_int: 50
  a_float: 10
 ```
-Notice that because c_a is a class we have to iterate all its fields recursively. The function PrintReflectable available in Main.cpp is a good example of how to iterate fields properly
+Notice that because c_a is a class we have to iterate all its fields recursively. The function PrintReflectable available in Main.cpp is a good example of how to iterate all kind of fields properly, you can use it as a template for functions where you need to iterate through all class fields
