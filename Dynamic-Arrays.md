@@ -19,11 +19,9 @@ for(int i = 0; i < 5; ++i)
 	h_vector_handler->Push();
 	h_vector_handler->GetElem(i).Set< int >(i);
 }
-PrintReflectable(&h);
 
 //Remove the last element
 h_vector_handler->Pop();
-PrintReflectable(&h);
 
 //Change one of the elements
 h_vector.GetElem(1).Set< int >(111);
