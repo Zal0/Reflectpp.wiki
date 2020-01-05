@@ -4,7 +4,7 @@
 - [Inheritance](https://github.com/Zal0/Reflectpp/wiki/Inheritance)
 - [Composition](https://github.com/Zal0/Reflectpp/wiki/Composition)
 - [Arrays](https://github.com/Zal0/Reflectpp/wiki/Arrays)
-- [Dynami Arrays (std::vector)](https://github.com/Zal0/Reflectpp/wiki/Dynamic-Arrays)
+- [Dynamic Arrays (std::vector)](https://github.com/Zal0/Reflectpp/wiki/Dynamic-Arrays-(std::vector))
 - Enums
 - Properties
 - Pointers
