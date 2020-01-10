@@ -5,7 +5,7 @@
 - [Composition](https://github.com/Zal0/Reflectpp/wiki/Composition)
 - [Arrays](https://github.com/Zal0/Reflectpp/wiki/Arrays)
 - [Dynamic Arrays (std::vector)](https://github.com/Zal0/Reflectpp/wiki/Dynamic-Arrays-(std::vector))
-- Enums
+- [Enums](https://github.com/Zal0/Reflectpp/wiki/Enums)
 - Properties
 - Pointers
 - Json Tools
