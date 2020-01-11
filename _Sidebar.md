@@ -6,6 +6,6 @@
 - [Arrays](https://github.com/Zal0/Reflectpp/wiki/Arrays)
 - [Dynamic Arrays (std::vector)](https://github.com/Zal0/Reflectpp/wiki/Dynamic-Arrays-(std::vector))
 - [Enums](https://github.com/Zal0/Reflectpp/wiki/Enums)
-- Properties
+- [Properties](https://github.com/Zal0/Reflectpp/wiki/Properties)
 - Pointers
 - Json Tools
