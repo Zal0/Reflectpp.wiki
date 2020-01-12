@@ -96,4 +96,4 @@ n_float_vector_array[2]: size 2
    [0] 10
 level: HIGH
 ```
-Notice how enum values are serialized as their corresponding int value for performance reasons
+Notice how enum values are serialized as their corresponding int values for performance reasons
